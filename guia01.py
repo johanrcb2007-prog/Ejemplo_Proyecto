@@ -26,4 +26,5 @@ boton = ttk.Button(
 boton.pack(pady=10)
 
 # Mantener la Ventana abierta 
-ventana.mainloop()  # Inicia el ciclo de eventos para que la aplicacion responda a las interacciones del usuario. 
+ventana.mainloop()  # Inicia el ciclo de eventos para que la aplicacion responda a las interacciones del usuario.
+
