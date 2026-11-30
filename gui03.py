@@ -12,3 +12,4 @@ correo.grid(row=0, column=1, padx=5, pady=6) # Empaquetar el campo de entrada
 ttk.Button(marco, text="Aceptar").grid(row=1, column=1, sticky="e") #Boton de aceptar
 ventana.mainloop()
 
+
